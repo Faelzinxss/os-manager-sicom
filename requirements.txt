@@ -1,0 +1,8 @@
+pandas
+openpyxl
+pywinauto
+pyautogui
+pyperclip
+keyring
+# Para gerar o .exe (opcional):
+# pyinstaller

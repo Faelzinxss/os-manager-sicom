@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Dados da operação (não versionar)
+lote_os.xlsx
+backup_emergencia_sicom.csv
+prints_erros_sicom/
+SIGOS_*.xlsx
+
+# Sistema
+.DS_Store
+Thumbs.db
